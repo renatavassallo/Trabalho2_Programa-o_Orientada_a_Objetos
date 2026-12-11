@@ -1,0 +1,24 @@
+TESTES JUNIT - BIBLIOTECA ACADEMICA
+
+Extraia a pasta 'biblioteca' deste ZIP dentro de:
+biblioteca-academica/src/test/java/
+
+Os arquivos existentes, especialmente SistemaServicoTest.java, devem ser mantidos.
+
+Arquivos novos:
+- biblioteca/servico/CalculadoraMultaTest.java
+- biblioteca/servico/EmprestimoServicoTest.java
+- biblioteca/domain/modelo/PessoaTest.java
+- biblioteca/domain/modelo/LivroTest.java
+- biblioteca/domain/modelo/SolicitacaoEmprestimoTest.java
+
+Execute na raiz do repositório:
+mvn -f biblioteca-academica/pom.xml clean test
+
+NOTAS IMPORTANTES:
+1. Os testes foram escritos com base nas classes e métodos compartilhados na conversa.
+2. EmprestimoServicoTest usa reflexão para isolar o singleton e preparar uma sessão administrativa de teste; o serviço não oferece uma API pública de fixture.
+3. Os testes são em memória e não comprovam integração JDBC/MySQL.
+4. Livro não valida código/título/autor atualmente; os testes verificam apenas o comportamento existente.
+5. SistemaServico não aplica atualmente os limites de empréstimo de Aluno e Professor; os testes verificam os métodos de limite, não a aplicação desses limites no fluxo de empréstimo.
+6. Mantenha a dependência JUnit Jupiter no pom.xml com escopo test.

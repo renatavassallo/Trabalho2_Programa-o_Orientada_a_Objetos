@@ -1,0 +1,16 @@
+*.class
+bin/
+target/
+
+# Arquivos gerados pelo Maven
+target/
+*.class
+
+# Arquivos locais do banco H2
+*.mv.db
+*.trace.db
+*.lock.db
+
+# Configuracoes locais de IDE
+.idea/
+*.iml
